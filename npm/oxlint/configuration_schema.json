@@ -7698,6 +7698,9 @@
             }
           ]
         },
+        "typescript/jsx-no-leaked-render": {
+          "$ref": "#/definitions/RuleNoConfig"
+        },
         "typescript/method-signature-style": {
           "anyOf": [
             {
